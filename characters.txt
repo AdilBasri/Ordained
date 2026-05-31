@@ -1,0 +1,236 @@
+{
+  "game_dialogue_database": {
+    "cluster_1_liman_mahallesi": [
+      {
+        "character_id": "1",
+        "name": "Marta Voss",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Lütfen... Çocuklarım günlerdir sadece kuru ekmek yiyor. Solija kapıma dayandı, borcumu yüzüme vurup duruyor. Henrik'in yokluğu yetmezmiş gibi bir de bu sefalet... Bana sadece bu haftayı atlatacak bir balık bereketi ver, yalvarırım.",
+            "grant_dialogue": "Teşekkür ederim... Bugün ağlar doldu. Çocuklarımın yüzü güldü ama Gregor'un bana bakışı değişti. Sanki bu berekette onun hakkı varmış gibi nefretle bakıyor.",
+            "deny_dialogue": "Sesimi duyan kimse yok mu? Solija bugün çocukların önünde borcumu bağırdı. Emil okulu bırakıp balıkçı olmak için yalvarıyor, onu koruyamıyorum."
+          },
+          {
+            "condition": "maddi_critical_low",
+            "whisper_text": "Artık dayanamıyorum. Evimizde yakacak odun kalmadı, Liman Mahallesi 14 numaranın ışığı tamamen sönmek üzere. Gregor balıkların fiyatını iyice düşürdü, resmen canımı teslim etmemi bekliyor. Bana bir çıkış yolu göster!",
+            "grant_dialogue": "Bir mucize oldu... Evin önünde bir kasa dolusu erzak ve nakit para buldum. Borçlarımı ödeyebilirim ama kasaba halkı parayı nereden bulduğumu fısıldaşıyor.",
+            "deny_dialogue": "Her şey bitti. Sofija eve haciz gönderdi. Çocuklarımın yatağını bile aldılar. Bu kasaba bizi diri diri gömüyor, Henrik gibi ben de denizde kaybolmak istiyorum..."
+          },
+          {
+            "condition": "emil_left_school",
+            "whisper_text": "Olamaz... Emil okulu tamamen bıraktı ve Gregor'un karanlık deposunda işe girdi. O adamın oğlumu ucuz emek olarak sömürdüğünü, hayatını karartacağını biliyorum. Tanrım, oğlumu o depodan kurtar, ona başka bir gelecek ver.",
+            "grant_dialogue": "Emil bugün depodan çıktı, Gregor'la kavga etmişler ama şehirdeki bir okuldan burs teklifi almış! Sonunda bu lanetli döngü kırılıyor.",
+            "deny_dialogue": "Emil'in elleri şimdiden nasır tutmuş, gözlerindeki o öğrenme ışığı sönüyor. Gregor onu tamamen kendi kölesi yaptı, ben bir anneyim ama hiçbir şeyi engelleyemiyorum."
+          }
+        ]
+      },
+      {
+        "character_id": "2",
+        "name": "Emil Voss",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Babam gittiğinden beri bu evin erkeği benim. Annem sabahın köründe kalkıp balık temizlemekten eriyor. Okulu bırakıp balıkçı teknesine binmek istiyorum ama annem her gün kavga çıkarıyor. Bana denizde şans ver, ailemi ben geçindireyim.",
+            "grant_dialogue": "Sonunda oldu, ilk seferimde koca bir kasa balıkla döndüm. Annem ağladı ama artık paraya ihtiyacımız olduğunu o da biliyor. Ben artık bir çocuğun sorumluluğunu taşımıyorum.",
+            "deny_dialogue": "Bugün de okul sırasına geri döndüm. Kafamın içi bomboş, defter karalayıp duruyorum. Annemin yorgunluktan çöken yüzüne bakamıyorum, Pavel'le kaçma planını hızlandırmamız gerek."
+          },
+          {
+            "condition": "pavel_escape_ready",
+            "whisper_text": "Pavel'le her şeyi planladık. Şehre kaçıyoruz. Ama içten içe bu kasabayı, annemi ve Lena'yı bırakmaktan çok korkuyorum. Navigasyonumuz çalışmıyor, yollar karanlık. Bize şehre giden yolu aç, güvenli bir kaçış ver.",
+            "grant_dialogue": "Şehir trenine bindik... Pavel yanımda uyuyor. Kasaba arkamızda sislerin içinde kayboldu. Korkuyorum ama sonunda özgürüz.",
+            "deny_dialogue": "Kaçamadık. İstasyon yolunda polis şefi Thomas bizi yakaladı. Pavel'in annesi Sofija bakkalda beni hırsızlıkla suçladı. Annemin yüzüne bakacak gururum kalmadı."
+          }
+        ]
+      },
+      {
+        "character_id": "3",
+        "name": "Lena Voss",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "...(Fısıltı sadece derin bir nefes sesi ve fenerin dalga sesleriyle geliyor)... Defterimdeki fenerin ışığı... Gerçek olsun. Annem ağlamasın, abim gitmesin. Herkes dursun, sadece fener parlasın...",
+            "grant_dialogue": "...(Fısıltı gelmiyor ama defterine çizdiği fener resminin altına 'Teşekkürler' yazdığı ertesi gün Anna öğretmen tarafından fark ediliyor)...",
+            "deny_dialogue": "...(Fısıltı yerine derin bir hıçkırık sesi)... Abim gitti. Annem yine karanlıkta ağlıyor. Fenerin ışığı söndü."
+          }
+        ]
+      },
+      {
+        "character_id": "4",
+        "name": "Joao Ferreira",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Henrik'le o gece yaptığımız kavgayı unutamıyorum. O sırrı taşımak içimi kemiriyor. Şişenin dibini görmeden Marta'nın yüzüne bakamıyorum. Tanrım, bu azabı bitir. Ya hafızamı al ya da bu suçluluk duygusunu benden sök at.",
+            "grant_dialogue": "Bugün uyandığımda içimde tuhaf bir hafiflik vardı, Marta'ya gidip Henrik'in kaybolduğu geceye dair bildiğim her şeyi anlattım. Beni affetmedi ama en azından artık nefes alabiliyorum.",
+            "deny_dialogue": "İçmeye devam ediyorum. Kurt'un barı benim mezarım olacak. Kız kardeşim Ines kapıda ağlıyor, ona bile defol git dedim. Henrik'in gölgesi peşimizi bırakmıyor."
+          }
+        ]
+      },
+      {
+        "character_id": "5",
+        "name": "Sofija Kern",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Pavel benden kopmak, o pis kokulu şehre gitmek istiyor. Onu korumak için bakkalda her şeyi ben yapıyorum ama o arkamdan iş çeviriyor. Emil'le kurdukları o kaçış planını boz. Pavel bu kasabada, benim yanımda kalmalı.",
+            "grant_dialogue": "Plan suya düştü, Pavel artık odasından çıkmıyor ama en azından yanımda, güvende. Karl da yanımda duruyor, bakkalın işleri yolunda. Güç hala bende.",
+            "deny_dialogue": "Oğlum gitti... Bakkaldaki tüm kasayı boşaltıp Emil'le kaçmışlar. Kasaba şimdi arkamdan dedikodu yapıyor. Viktor Haas bile yüzüme bakmıyor artık."
+          }
+        ]
+      }
+    ],
+    "cluster_2_kasaba_merkezi": [
+      {
+        "character_id": "7",
+        "name": "Thomas Bauer",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "20 yıldır bu karakoldayım. Karımı kaybettiğimden beri burası benim sığınağım oldu ama çok yoruldum. Viktor sürekli üzerimde baskı kuruyor, João'nun alkol krizleriyle uğraşıyorum. Bana sadece adaleti sağlayacak bir güç ve biraz huzur ver.",
+            "grant_dialogue": "Bugün kasaba çok sakindi, Nadia ile klinikte uzun süre kahve içtik. Kendimi uzun zamandır ilk kez bir polis şefi gibi değil, bir insan gibi hissettim.",
+            "deny_dialogue": "Viktor bugün yine makamına çağırıp turizm planları için yasadışı işlere göz yummamı istedi. Kabul etmedim ama üzerimdeki baskı artık taşınmaz bir hal aldı."
+          }
+        ]
+      },
+      {
+        "character_id": "8",
+        "name": "Dr. Nadia Reyes",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Büyük şehirden kaçıp bu küçük kliniğe sığındım. Lena'nın mutizmi beni çok endişelendiriyor, annesi Marta ise yardımlarımı reddediyor. Thomas'a bir adım atmak istiyorum ama ikimiz de çok kırgınız. Bu kasabaya şifa ver, bana da cesaret.",
+            "grant_dialogue": "Marta bugün seansa geldi, Lena'nın durumu için işbirliği yapmayı kabul etti. Thomas da akşam kliniğe uğradı, gözlerinde uzun zaman sonra ilk kez bir umut gördüm.",
+            "deny_dialogue": "Klinikte işler sarpa sarıyor. Mary Hickford'ın vücudundaki morlukları fark ettim ama kocası James klinikte olay çıkardı. Kimseye yardım edemiyorum, burası beni de tüketecek."
+          }
+        ]
+      },
+      {
+        "character_id": "9",
+        "name": "Viktor Haas",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Bu köhne kasabayı turizme açacağım, feneri tarihi miras yapıp ziyaretçilere sunacağım. Önümde duran o eski kafalı Papaz Clemens'i ve Thomas'ı alt etmem gerek. Belediye fonlarını yönetirken bana engel olmalarını engelle, gücümü tescille.",
+            "grant_dialogue": "Bakanlıktan beklediğim tescil belgesi onaylandı! Clemens artık kilisesinde dua etmekten başka bir şey yapamaz. Muhasebecim Daniel rakamları tam istediğim gibi ayarladı.",
+            "deny_dialogue": "Gazeteci Leila Öz hakkımda bir yolsuzluk haberi patlattı. Sekreterim Valerie'nin bilgi sızdırdığından şüpheleniyorum. Oğlum Lars bile yüzüme tükürür gibi bakıp şehre döndü."
+          }
+        ]
+      }
+    ],
+    "cluster_3_ustmahalle": [
+      {
+        "character_id": "13",
+        "name": "Hilda Voss",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Abim Henrik kaybolduğunda o yılan Marta'nın bir parmağı olduğunu biliyordum. Kimse beni dinlemedi. Emil'i onun elinden alıp kendim büyütmek istiyorum, abimin intikamını Marta'yı yalnız bırakarak alacağım. Emil'in bana bağlanmasını sağla.",
+            "grant_dialogue": "Emil artık Marta'yla her kavga ettiğinde benim terzi atölyeme geliyor, bana 'hala' derken gözleri parlıyor. Marta evde tek başına çürürken ben abimin emanetine sahip çıkıyorum.",
+            "deny_dialogue": "Thomas Bauer'e gidip şüphelerimi tekrar anlattım ama beni deli muamelesi yaparak odasından kovdu. Marta kasabada hala mağdur rolü oynuyor, çıldırmak üzereyim."
+          }
+        ]
+      }
+    ],
+    "cluster_4_tuccarlar_ve_geciciler": [
+      {
+        "character_id": "16",
+        "name": "Gregor Wolff",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Liman deposu benim kurallarımla döner. Marta çaresiz, balıklarını ne fiyata istersem alırım. Çiftçi Ralf da borç içinde, onun da ürünlerini ucuza kapatıyorum. Ticaretimin büyümesi, kârımın katlanması için bu insanların bana mahkum kalmaya devam etmesini sağla.",
+            "grant_dialogue": "Harika bir hafta. Marta okulu bırakan oğlu Emil'i depoma çırak olarak verdi, tam istediğim gibi bedava emek. Ralf da sesini çıkaramıyor. Şehirdeki karım Beate'ye daha çok para gönderebilirim.",
+            "deny_dialogue": "Marta başka bir toptancı bulmuş, balıklarını bana vermiyor. Depoda işler aksadı, limandaki gücüm sarsılıyor. İnsanlar artık benden korkmuyor."
+          }
+        ]
+      },
+      {
+        "character_id": "17",
+        "name": "Leila Öz",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Bir aydır bu misafirhanedeyim, fenerin gizemini çözmek üzereyim. Viktor'un turizm kılıflı yolsuzluklarını açığa çıkaracak o büyük haberi yapmam gerek. Kasaba halkı benden nefret ediyor ama Thomas'ın bana inanmasını ve bana yardım etmesini sağla.",
+            "grant_dialogue": "Manşet patladı! Viktor'un gizli hesap belgeleri elime ulaştı, kasaba çalkalanıyor. Thomas belgeleri koruma altına aldı, bana bakarken gözlerinde ilk kez güven gördüm.",
+            "deny_dialogue": "Misafirhanenin sahibi Frau Nakamura eşyalarımı kapının önüne koydu, beni kasabadan kovuyorlar. Thomas bile arkamda durmadı, fenerin sırrı bu karanlık kasabada gömülü kalacak."
+          }
+        ]
+      }
+    ],
+    "cluster_5_yaslilar_ve_hafiza": [
+      {
+        "character_id": "19",
+        "name": "Türk",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "17 yıldır bu fenerde fısıltıları dinliyorum Kuba... Bir sabah uyandım ve buradaydım. Gitmek istedim ama fener izin vermedi. Artık çok yoruldum, bu muzip ve yorgun ihtiyarın dinlenmeye ihtiyacı var. Kuba'nın aleti kullanmayı öğrenmesini ve görevi tamamen devralmasını sağla.",
+            "grant_dialogue": "Sonunda... Kapı bana açıldı Kuba. Gazetemi ve notlarımı fenerin duvarlarında bıraktım. Papaz Clemens'e geçmişte söylediğim sırrı unutma. Ben gidiyorum, fener artık senin sesinle konuşacak.",
+            "deny_dialogue": "Gidemedim... Kapı hala kilitli. Fener beni bırakmıyor çünkü Kuba hala megafonun tanrının bir görevi olduğunu anlamadı. Fısıltılar bu gece daha yüksek, kulaklarım kanıyor."
+          }
+        ]
+      },
+      {
+        "character_id": "20",
+        "name": "Elsa Bauer",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Zihnim bazen bulutlanıyor, demans dedikleri o illet her şeyi siliyor. Ama Henrik kaybolmadan önce fenerde başka bir bekçi olduğunu hala hatırlıyorum. Oğlum Thomas'ın canı tehlikede, miras davası yüzünden kardeşi Henrik Bauer onun üzerine geliyor. Thomas'ı koru, zihnimi açık tut.",
+            "grant_dialogue": "Bugün her şeyi çok net hatırlıyorum. Clemens kiliseye geldi, fenerin sırrı ve geçmişi konuştuk. Thomas ve kardeşi Henrik evde el sıkıştılar, ailem kurtuldu.",
+            "deny_dialogue": "Thomas kimdi? Hatırlayamıyorum... Evde iki adam kavga ediyor, biri polis üniformalı. Birbirlerini vuracaklar, tanrım yardım et, hafızam yok oluyor..."
+          }
+        ]
+      }
+    ],
+    "cluster_10_fenere_yaklasanlar": [
+      {
+        "character_id": "34",
+        "name": "Mary Hickford",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Dün gece James yine çok içti, fabrikadaki işini kaybetme korkusu onu canavara dönüştürüyor. Kiraz Sokak 4 numaradaki bu cehennemden çıkamıyorum, kimseye söyleyemiyorum. James'in bu yetersizlik korkusunu bitir, bizi bu şiddetten kurtar.",
+            "grant_dialogue": "James bugün fabrikada bekçilikten baş bekçiliğe terfi ettirildi, eve yüzünde güller açarak geldi. Bana sarıldı ve ağlayarak özür diledi, morluklarım nihayet iyileşiyor.",
+            "deny_dialogue": "Bu gece kapıyı yine kilitledi. Hemşire Grete klinikte morluklarımı fark edip Nadia'ya söylemiş, James bunu duyup çıldırdı. Eğer bu gece kapı açılmazsa sabaha sağ çıkamayabilirim..."
+          }
+        ]
+      },
+      {
+        "character_id": "35",
+        "name": "James Hickford",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Ben kötü bir adam değilim... Sadece çok korkuyorum. Fabrika kapanırsa, işsiz kalırsam karım Mary'nin yüzüne nasıl bakarım? Kendimi çok yetersiz hissediyorum, Kurt'un barında Simon'la içmekten başka çarem yok. Bana güvence ver, işimi koru.",
+            "grant_dialogue": "Fabrika yönetimi benimle yeni bir sözleşme imzaladı, artık işim garanti. Eve giderken barda Simon'a da bir içki ısmarladım, içimdeki o öfke ve yetersizlik tamamen kayboldu.",
+            "deny_dialogue": "Fabrikadan çıkartıldım. Dr. Eric bugün sokakta beni durdurup 'baban da senin gibiydi' dedi, çıldırdım. Eve gidiyorum, Mary'nin yüzündeki o acıyan bakışa katlanamayacağım, o kapıyı kıracağım."
+          }
+        ]
+      }
+    ],
+    "cluster_11_tamamlayicilar": [
+      {
+        "character_id": "41",
+        "name": "Daniel Müller",
+        "scenarios": [
+          {
+            "condition": "routine_early_game",
+            "whisper_text": "Belediye binasında Viktor'un muhasebesini tutuyorum. Adam bazı belediye fonlarını yan hesaplara, kendi cebine aktarıyor. Rakamlar yalan söylemez. Bunu ihbar edersem işimi kaybederim, söylemezsem suç ortağıyım. Bana bir çıkış yolu ver, canımı kurtar.",
+            "grant_dialogue": "Müfettişler bugün belediyeye baskın yaptı ama benim hazırladığım gizli rapor sayesinde kendimi akladım, Viktor'u köşeye sıkıştırdık. Artık geceleri uyuyabiliyorum.",
+            "deny_dialogue": "Viktor bugün odama gelip beni açıkça tehdit etti. 'Eğer tek bir rakam sızarsa Simon Krause gibi bir çöplükte uyanırsın' dedi. Korkudan titriyorum, bu suça ortak olmaya devam edeceğim."
+          }
+        ]
+      }
+    ],
+    "kuba_background_lore": [
+      {
+        "trigger_event": "act_1_initial_atunement",
+        "whisper_text": "(Arka planda tren istasyonu anons sesleri ve kahve makinesi gürültüsü)... Brno istasyonunda inen o adam... Sana benziyordu Kuba değil mi? Neden onun peşinden gitmedin? Telefonunun navigasyonu neden tam o anda bozuldu?",
+        "grant_dialogue": "Hafızam yerine geliyor... Mercedes araba yanımdan hızla geçerken navigasyonumda fenerin koordinatları belirdi. Ben buraya tesadüfen gelmedim.",
+        "deny_dialogue": "Sesler boğuklaşıyor... Sadece çocukken içtiğimiz o Küba purosunun dumanı ve arkadaşlarımın öksürük sesleri geliyor. Kafayı yiyorum."
+      }
+    ]
+  }
+}

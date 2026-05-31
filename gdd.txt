@@ -1,0 +1,223 @@
+{
+  "game_narrative_database": {
+    "system_config": {
+      "stat_rules": {
+        "critical_threshold": 40,
+        "collapse_condition": "Psychology < 40 AND (Health < 40 OR Finance < 40)"
+      }
+    },
+    "story_chapters": {
+      "chapter_1_the_lost_husband": {
+        "title": "Kayıp Koca Henrik'in Sırrı",
+        "description": "Henrik Voss'un 2 yıl önce denizde kaybolmasının arkasındaki cinayet, para ve ihanet ağını çözme veya örtbas etme hikayesi.",
+        "nodes": [
+          {
+            "node_id": "henrik_node_1",
+            "trigger": "Player highlights 'Kavga' keyword in Joao's newspaper headline",
+            "character_id": "4",
+            "character_name": "Joao Ferreira",
+            "selection_type": "INVESTIGATE_WHISPER",
+            "whisper_text": "(Derin, titrek bir soluk) Kuba... O gece sahilde fenerin ışığı kapandığında Henrik bana bağırdı. Viktor'un belediye fonlarını liman üzerinden nasıl akladığını öğrenmişti. Onu durdurmaya çalıştım, kavga ettik... Megafondan yalvarıyorum, o geceye dair vicdan azabımı dindir ya da beni tamamen delirt.",
+            "choices": [
+              {
+                "choice_type": "GRANT_ABSOLUTION",
+                "choice_text": "Joao'nun vicdanını rahatlat (Sırrı göm).",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "4", "stat": "Psychology", "value": 30 },
+                    { "character_id": "1", "stat": "Psychology", "value": -15 }
+                  ],
+                  "moral_debt_change": 1
+                },
+                "consequence_headline": "Limanın Yaşlı Balıkçısı Joao Ferreira Alkolü Bıraktı, Kiliseye Bağış Yaptı.",
+                "next_node_unlock": "henrik_node_3_buried"
+              },
+              {
+                "choice_type": "DENY_FORCE_TRUTH",
+                "choice_text": "Dileği reddet ve gerçeği kusmaya zorla.",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "4", "stat": "Psychology", "value": -25 },
+                    { "character_id": "7", "stat": "Psychology", "value": 15 }
+                  ],
+                  "moral_debt_change": 0
+                },
+                "consequence_headline": "Şok İtiraf! Joao Ferreira Karakola Giderek Henrik Voss'un Son Gecesi Hakkında İfade Verdi.",
+                "next_node_unlock": "henrik_node_2_investigation"
+              }
+            ]
+          },
+          {
+            "node_id": "henrik_node_2_investigation",
+            "trigger": "Follows henrik_node_1 -> DENY_FORCE_TRUTH",
+            "character_id": "13",
+            "character_name": "Hilda Voss",
+            "selection_type": "REVENGE_WHISPER",
+            "whisper_text": "Kuba! Joao'nun itirafını duydun. Abimi o adam ve belediye başkanı Viktor öldürdü, eminim! Thomas Bauer korkudan dosyayı kapatmaya çalışıyor. Marta zaten en başından beri bu işin içindeydi, abimin parasını yiyorlar! Bana Viktor'u yok edecek o kanıtı fenerin gizli çekmecelerinden ver!",
+            "choices": [
+              {
+                "choice_type": "GRANT_REVENGE",
+                "choice_text": "Viktor'un suç belgelerini Hilda'nın terzi dükkanına 'fısılda'.",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "13", "stat": "Psychology", "value": 20 },
+                    { "character_id": "9", "stat": "Finance", "value": -40 },
+                    { "character_id": "9", "stat": "Psychology", "value": -30 },
+                    { "character_id": "1", "stat": "Psychology", "value": -20 }
+                  ]
+                },
+                "consequence_headline": "Belediyede Yolsuzluk Depremi! Terzi Hilda Voss'un Sızdırdığı Belgeler Başkan Viktor Haas'ı İndirdi.",
+                "next_node_unlock": "henrik_chapter_ending_justice"
+              },
+              {
+                "choice_type": "DENY_PROTECT_TOWN",
+                "choice_text": "İntikam fısıltısını reddet, kasaba dengesini koru.",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "13", "stat": "Psychology", "value": -30 },
+                    { "character_id": "9", "stat": "Finance", "value": 15 }
+                  ]
+                },
+                "consequence_headline": "Terzi Atölyesinde Histeri Krizi: Hilda Voss Akıl Hastanesine Kaldırıldı.",
+                "next_node_unlock": "henrik_chapter_ending_tragedy"
+              }
+            ]
+          }
+        ]
+      },
+      "chapter_2_the_beaten_wife": {
+        "title": "Kiraz Sokak Cehennemi",
+        "description": "Mary ve James Hickford arasındaki domestic şiddet ve fabrikadaki ekonomik çöküş sarmalı.",
+        "nodes": [
+          {
+            "node_id": "domestic_node_1",
+            "trigger": "Grete reports bruises to Nadia OR Day count > 15",
+            "character_id": "34",
+            "character_name": "Mary Hickford",
+            "selection_type": "ESCAPE_OR_ENDURE",
+            "whisper_text": "Kuba... Dün gece James kafama bir şişe fırlattı, Dr. Nadia Reyes'e yalan söylemekten bıktım. Eğer bu kasabadan kaçamazsam beni öldürecek. İstasyon şefinin bana bilet vermesini sağla, bu gece arkama bakmadan gitmek istiyorum.",
+            "choices": [
+              {
+                "choice_type": "GRANT_ESCAPE",
+                "choice_text": "Mary'nin kasabadan kaçmasını sağla.",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "34", "stat": "Health", "value": 30 },
+                    { "character_id": "34", "stat": "Psychology", "value": 25 },
+                    { "character_id": "35", "stat": "Psychology", "value": -40 },
+                    { "character_id": "35", "stat": "Health", "value": -15 }
+                  ]
+                },
+                "consequence_headline": "Kiraz Sokak'ta Gizemli Firar! Mary Hickford Arkasında Bir İz Bırakmadan Ortadan Kayboldu.",
+                "next_node_unlock": "domestic_node_james_collapse"
+              },
+              {
+                "choice_type": "DENY_STAY_AND_FIX",
+                "choice_text": "Kaçışını engelle, James'i sakinleştirmeyi dene (James'e odaklan).",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "34", "stat": "Psychology", "value": -20 },
+                    { "character_id": "35", "stat": "Psychology", "value": 10 }
+                  ]
+                },
+                "consequence_headline": "Hickford Evinde Sessizlik: Mary Hickford Komşularıyla Görüşmeyi Tamamen Kesti.",
+                "next_node_unlock": "domestic_node_james_fix"
+              }
+            ]
+          },
+          {
+            "node_id": "domestic_node_james_collapse",
+            "trigger": "Follows domestic_node_1 -> GRANT_ESCAPE",
+            "character_id": "35",
+            "character_name": "James Hickford",
+            "selection_type": "CRISIS_CHOICE",
+            "whisper_text": "Mary gitti... Ev bomboş. Ben ne yaptım? Fabrikadaki işimi de kaybetmek üzereyim, Simon Krause ile barda her gece intiharı konuşuyoruz. Fener! Karımı geri getir ya da bana bu acıyı bitirecek bir mermi ver!",
+            "choices": [
+              {
+                "choice_type": "GRANT_MORTAL_DIP",
+                "choice_text": "James'in acısını dindir (Fabrika yangını / Sabotaj).",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "35", "stat": "Health", "value": -100 },
+                    { "character_id": "30", "stat": "Finance", "value": -30 }
+                  ]
+                },
+                "consequence_headline": "Liman Fabrikasında Korkunç Yangın: Bekçi James Hickford Alevlerin Arasında Can Verdi."
+              },
+              {
+                "choice_type": "DENY_REDEMPTION",
+                "choice_text": "Dileği reddet, James'i Dr. Eric ile yüzleşmeye zorla.",
+                "stat_effects": {
+                  "character_effects": [
+                    { "character_id": "35", "stat": "Psychology", "value": 40 },
+                    { "character_id": "48", "stat": "Psychology", "value": 20 }
+                  ]
+                },
+                "consequence_headline": "Eski Doktor Eric, Alkolik Bekçi James'i Kliniğe Yatırarak Rehabilitasyon Sürecini Başlattı."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sandbox_stat_triggers": [
+      {
+        "trigger_condition": "Any Character Psychology < 40",
+        "dynamic_whisper": {
+          "selection_type": "DESPERATION",
+          "whisper_text": "Kuba... Kafamın içindeki sesler fenerin fısıltılarına karışıyor. Artık dayanamıyorum. Kasaba benden nefret ediyor, herkes arkamdan konuşuyor. Bana sadece bir gece deliksiz bir uyku ver, yoksa bu uykuyu ben kendim alacağım.",
+          "choices": [
+            {
+              "choice_type": "GRANT_NUMB",
+              "choice_text": "Karakteri hissizleştir (Psikolojiyi yapay olarak yükselt, sağlığı düşür).",
+              "stat_effects": {
+                "character_effects": [
+                  { "character_id": "TARGET", "stat": "Psychology", "value": 30 },
+                  { "character_id": "TARGET", "stat": "Health", "value": -20 }
+                ]
+              },
+              "consequence_headline": "[TARGET_NAME] Geçirdiği Ağır Histeri Krizinin Ardından Konuşma Yetisini Tamamen Kaybetti."
+            },
+            {
+              "choice_type": "DENY_ABANDON",
+              "choice_text": "Dileği reddet (Kaderine terk et).",
+              "stat_effects": {
+                "character_effects": [
+                  { "character_id": "TARGET", "stat": "Psychology", "value": -20 }
+                ]
+              },
+              "consequence_headline": "Kasabada Hüzünlü Gün: [TARGET_NAME] Evinde Hareketsiz Halde Bulundu."
+            }
+          ]
+        }
+      }
+    ],
+    "kuba_sanity_loops": [
+      {
+        "loop_id": "kuba_memory_1",
+        "trigger": "Player has caused more than 3 character collapses (Moral Debt > 3)",
+        "whisper_text": "(Fener dalgaları çok şiddetli, megafondan kendi çocukluk sesi geliyor) Kuba... Tren istasyonundaki o adamı hatırladın mı? O sendin. Almanya'ya giden trene binen sendin. Fener seni seçmedi Kuba, sen fenerden kaçamadığın için buradasın. Şimdi söyle, o tetiği kim çekti?",
+        "choices": [
+          {
+            "choice_type": "KUBA_ACCEPT_BURDEN",
+            "choice_text": "Suçluluğu kabul et ve fenerle bütünleş.",
+            "stat_effects": {
+              "kuba_sanity": -20,
+              "town_attunement": 30
+            },
+            "consequence_text": "Fenerin duvarlarındaki kazınmış isimlere kendi adını da ekledin. Türk'ün neden muzipçe gülümsediğini şimdi anlıyorsun."
+          },
+          {
+            "choice_type": "KUBA_REJECT_BURDEN",
+            "choice_text": "Fenerin fısıltılarını reddet, megafona bağır.",
+            "stat_effects": {
+              "kuba_sanity": 10,
+              "town_attunement": -25
+            },
+            "consequence_text": "Megafona avazın çıktığı kadar bağırdın. Ertesi gün gazetede hiçbir şey yazmıyordu. Kasaba seni yavaş yavaş kusuyor."
+          }
+        ]
+      }
+    ]
+  }
+}

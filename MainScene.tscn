@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://blyp5t1xm0wiq"]
+
+[ext_resource type="Texture2D" uid="uid://cwfuntupl654i" path="res://background_evening.jpg" id="1_3mqji"]
+[ext_resource type="Script" uid="uid://cxrxaehj1c1e0" path="res://main_scene.gd" id="1_x4av3"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_x4av3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(959.9999, 539.99994)
+scale = Vector2(1.425595, 1.4010415)
+texture = ExtResource("1_3mqji")
+
