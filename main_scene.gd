@@ -96,19 +96,23 @@ var background_sprite: Sprite2D
 
 # Hardcoded Intro Dialog
 var intro_dialog_lines: Array = [
-	{"speaker": "turk", "text": "Kapı açıktı zaten. Buraya kaza ile gelinmez, oğlum."},
-	{"speaker": "kuba", "text": "Almanya'ya gidiyordum. Navigasyon beni buraya getirdi."},
-	{"speaker": "turk", "text": "Navigasyon seni mi getirdi... Yoksa sen mi buldun?"},
-	{"speaker": "kuba", "text": "Ne fark eder? Kim olduğunuzu bilmiyorum, bu yerin ne olduğunu da. Gitmem lazım."},
-	{"speaker": "turk", "text": "Bir dakika... Sadece bir dakika. Bak şu pencereye."},
-	{"speaker": "turk", "text": "Şu anda orada, o evde bir adam uyuyor. Yarın işini kaybedecek. Ben bilirim çünkü dün gece burada söyledim."},
-	{"speaker": "kuba", "text": "Ne saçmalıyorsunuz."},
-	{"speaker": "turk", "text": "Mary Hickford. İşini koru. Üç kelime. Söyledim ve sabah telefon geldi."},
-	{"speaker": "kuba", "text": "Bu... tesadüf."},
-	{"speaker": "turk", "text": "On yedi yıldır her gece bu fenerin başındayım. Kaç tane tesadüf gerekir?"},
-	{"speaker": "turk", "text": "Fener seni seçti. Ben artık gidemiyorum. Ama sen gidebilirsin."},
-	{"speaker": "kuba", "text": "Bu delilik. Ben burada kalamam."},
-	{"speaker": "turk", "text": "Kal ya da git. Seçim senin. Ama bir kez duy... sadece bir kez."}
+	{"speaker": "kuba", "text": "Hey! Kimse yok mu? Kapı kilitli bile değildi... Amca? Kimsin sen?"},
+	{"speaker": "turk", "text": "(Muzip ve sakin bir gülümseme) Kapı açık kalır hep. Buraya yanlışlıkla gelinmez, oğlum. En azından sırtında o koca çantayla kilometrelerce yürüyen biri yanlışlıkla gelmez."},
+	{"speaker": "kuba", "text": "Almanya treninden indim. Brno'dan beri yoldayım, kafam kazan gibi. Arkadaşımın attığı konuma yürüyecektim ama gölün orada navigasyon tamamen delirdi. Sinyal gitti. Az önce de siyah bir Mercedes neredeyse beni eziyordu... Burası neresi?"},
+	{"speaker": "turk", "text": "(Duvarlardaki kazınmış isimleri ve notları gösterir) Navigasyon bozulmadı. Sadece seni getirmesi gereken yere getirdi. Trende uyuyakaldığında gördüğün o rüya... Hala ağzında Küba purosunun dumanı var gibi değil mi?"},
+	{"speaker": "kuba", "text": "(İrkilir) Sen... Sen bunu nereden biliyorsun? Kimsin sen, her yerde neden isimler yazıyor?"},
+	{"speaker": "turk", "text": "Çocukken o dumanı içine çekmeden üflediğinde arkadaşlarına çok havalı gelmiştin. Baban bile sana 'Kuba' demeye başlamıştı. Fener hafızayı sever, Kuba. Burası bir fener. Ama gemilere yol göstermez. İnsanlara yol gösterir."},
+	{"speaker": "kuba", "text": "Kafayı yemişsin. Ben gidiyorum. Polisi arayacağım, telefon zaten çekmiyor... Çekil önümden."},
+	{"speaker": "turk", "text": "(Kolundan sıkıca kavrar, gözleri parlar) Gidemezsin. İstesen de o kapı sana bir daha açılmaz. Çünkü artık yeni görevli sensin. Fener seni seçti. Eğer seçmeseydi, o Mercedes seni ezmişti ve navigasyonun seni bu kayalıklara çıkartmamıştı."},
+	{"speaker": "kuba", "text": "Bırak kolumu! Saçma sapan konuşma, ne görevlisi? Ben üniversite okumaya geldim!"},
+	{"speaker": "turk", "text": "Şu camın önündeki megafonu görüyor musun? Bu fener, insanların dualarını toplar. Eğer biz o pirinç boruya fısıldamazsak, insanların duaları yukarıya, Tanrı'ya ulaşamaz. Dünyanın dengesi bozulur."},
+	{"speaker": "kuba", "text": "Dua dağıtım santrali mi burası? Gerçekten delisin. Sen fısılda o zaman, ben gidiyorum."},
+	{"speaker": "turk", "text": "Ben on yedi yıldır fısıldıyorum! Yoruldum. Bak, dün gece şu boruya üç kelime fısıldadım: 'James Hickford... İşini koru.' Eğer inanmıyorsan yarın sabah gazeteyi oku. James'in fabrikadaki işi garantiye alınacak ve Kiraz Sokak'taki evinde karısı Mary bu gece dayak yemeyecek."},
+	{"speaker": "kuba", "text": "Bu sadece bir tesadüf olabilir. İnanmıyorum."},
+	{"speaker": "turk", "text": "On yedi yıldır tek bir hata yapmadım. Gerçek olup olmadığını bilmek istiyorsan, buradan çıkıp o insanları tek tek bulman gerekir. Ama buradan çıkış yok. Şimdi borunun başına geçme sırası sende. Ben özgürüm."},
+	{"speaker": "kuba", "text": "Dur, nereye gidiyorsun? Amca!"},
+	{"speaker": "turk", "text": "(Kapıdan çıkarken arkasına bakar) Fısıltılar gelmeye başladı bile Kuba. Kulak ver... Kulak ver ve o dalga boyunu yakala. Yoksa bu gece kasabada birileri ölecek."},
+	{"speaker": "system", "text": "[ÖĞRETİCİ]: Fareni (veya imlecini) ekrandaki ses dalgasının (waveform) üzerindeki parlak 'Netlik Bölgesi'nde tut. Fısıltıyı netleştirmek için 3 saniyen var. Başla!"}
 ]
 var intro_index: int = 0
 
@@ -149,8 +153,8 @@ func _ready() -> void:
 	
 	# 2. Dialogue panel on the RIGHT side of the screen
 	dialog_panel = Panel.new()
-	dialog_panel.position = Vector2(920, 60)
-	dialog_panel.size = Vector2(940, 960)
+	dialog_panel.position = Vector2(1100, 100)
+	dialog_panel.size = Vector2(760, 880)
 	dialog_panel.visible = false
 	
 	# Stylized semi-transparent dark panel (glassmorphism feel)
@@ -180,13 +184,15 @@ func _ready() -> void:
 	speaker_name.add_theme_color_override("font_outline_color", Color(0, 0, 0, 1.0))
 	speaker_name.add_theme_constant_override("outline_size", 4)
 	speaker_name.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	speaker_name.position = Vector2(132, 40)
+	speaker_name.size = Vector2(588, 72)
 	dialog_panel.add_child(speaker_name)
 	
 	# Separator line
 	var separator = ColorRect.new()
 	separator.color = Color(0.4, 0.45, 0.55, 0.35)
 	separator.position = Vector2(40, 132)
-	separator.size = Vector2(860, 2)
+	separator.size = Vector2(680, 2)
 	dialog_panel.add_child(separator)
 	
 	# Dialog text Label
@@ -197,7 +203,7 @@ func _ready() -> void:
 	dialog_text.add_theme_constant_override("outline_size", 4)
 	dialog_text.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	dialog_text.position = Vector2(40, 160)
-	dialog_text.size = Vector2(860, 440)
+	dialog_text.size = Vector2(680, 400)
 	dialog_panel.add_child(dialog_text)
 	
 	# Hint label
@@ -209,15 +215,15 @@ func _ready() -> void:
 	hint_label.add_theme_constant_override("outline_size", 3)
 	hint_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	hint_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	hint_label.position = Vector2(600, 890)
+	hint_label.position = Vector2(420, 810)
 	hint_label.size = Vector2(300, 30)
 	hint_label.visible = false
 	dialog_panel.add_child(hint_label)
 	
 	# Choice Container
 	choice_container = VBoxContainer.new()
-	choice_container.position = Vector2(40, 620)
-	choice_container.size = Vector2(860, 240)
+	choice_container.position = Vector2(40, 580)
+	choice_container.size = Vector2(680, 200)
 	choice_container.add_theme_constant_override("separation", 15)
 	choice_container.visible = false
 	dialog_panel.add_child(choice_container)
@@ -748,6 +754,7 @@ func _input(event: InputEvent) -> void:
 				return
 			if is_animating:
 				_skip_typewriter()
+				_show_whisper_choices(current_whisper_data)
 
 func _begin_dialog() -> void:
 	is_dialog_open = true
@@ -773,11 +780,26 @@ func _show_intro_line(idx: int) -> void:
 	var speaker = line["speaker"]
 	var text = line["text"]
 	
-	speaker_name.text = "Kuba" if speaker == "kuba" else "Türk"
+	if speaker == "kuba":
+		speaker_name.text = "Kuba"
+	elif speaker == "turk":
+		speaker_name.text = "Türk"
+	else:
+		speaker_name.text = "Sistem"
 	
-	# Draw procedural initial avatar for Turk
-	portrait_left.texture = null
-	portrait_left.visible = false
+	# Clear old procedural nodes
+	for child in portrait_left.get_children():
+		child.queue_free()
+	
+	if speaker == "kuba":
+		portrait_left.texture = load("res://kuba.jpg")
+		portrait_left.visible = true
+	elif speaker == "turk":
+		portrait_left.texture = load("res://turk.jpg")
+		portrait_left.visible = true
+	else:
+		portrait_left.texture = null
+		portrait_left.visible = false
 	
 	dialog_text.text = text
 	dialog_text.visible_characters = 0
@@ -1053,10 +1075,21 @@ func _show_whisper(whisper_data: Dictionary) -> void:
 	
 	speaker_name.text = name
 	
-	# Procedural Avatar gradient background based on character name hash
-	var char_color = _get_character_color(name)
-	var initials = _get_initials(name)
-	_draw_procedural_avatar(initials, char_color)
+	# Clear old procedural nodes
+	for child in portrait_left.get_children():
+		child.queue_free()
+		
+	if name == "Kuba":
+		portrait_left.texture = load("res://kuba.jpg")
+		portrait_left.visible = true
+	elif name == "Türk" or name == "Turk":
+		portrait_left.texture = load("res://turk.jpg")
+		portrait_left.visible = true
+	else:
+		# Procedural Avatar gradient background based on character name hash
+		var char_color = _get_character_color(name)
+		var initials = _get_initials(name)
+		_draw_procedural_avatar(initials, char_color)
 	
 	# Distort text based on success level
 	var final_text = text
